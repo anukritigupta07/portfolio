@@ -4,7 +4,7 @@
   <a href="https://anukriti-gupta-portfolio.vercel.app/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/anukritigupta03">LinkedIn</a> •
   <a href="https://github.com/anukritigupta07">GitHub</a> •
-  <a href="mailto:anukritig19@gmail.com">Email</a>
+  <a href="mailto:guptaanukriti093@gmail.com">Email</a>
 </p>
 
 ## 👩‍💻 About Me
@@ -140,7 +140,7 @@ A full-stack home-service booking platform that connects customers with service 
 
 I'm always interested in exploring development opportunities, collaborating on interesting projects, and connecting with fellow developers.
 
-- 📧 **Email:** anukritiverse@gmail.com
+- 📧 **Email:** guptaanukriti093@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/anukritigupta03](https://www.linkedin.com/in/anukritigupta03)
 - 🐙 **GitHub:** [github.com/anukritigupta07](https://github.com/anukritigupta07)
 - 🌐 **Portfolio:** [anukriti-gupta-portfolio.vercel.app](https://anukriti-gupta-portfolio.vercel.app/)
