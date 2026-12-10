@@ -14,7 +14,7 @@ import emailjs from "emailjs-com";
 
 export const Contact = () => {
   const contactInfo = {
-    email: "anukritig19@gmail.com",
+    email: "guptaanukriti093@gmail.com",
     location: "India",
     socials: [
       {
