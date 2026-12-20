@@ -18,7 +18,6 @@ I enjoy working across the entire development lifecycle — from crafting respon
 - 🎓 B.Tech in Information Technology
 - 💻 Full-Stack Development | MERN Stack
 - ☁️ DevOps | AWS | Cloud Technologies
-- 🧩 150+ DSA Problems Solved
 - 🚀 Interested in scalable systems and software engineering
 
 ---
