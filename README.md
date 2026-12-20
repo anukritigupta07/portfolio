@@ -1,4 +1,4 @@
-# 🌐 Anukriti Gupta | Full-Stack Developer
+# 🌐 Anukriti Gupta 
 
 <p align="center">
   <a href="https://anukriti-gupta-portfolio.vercel.app/">Portfolio</a> •
