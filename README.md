@@ -147,5 +147,5 @@ I'm always interested in exploring development opportunities, collaborating on i
 ---
 
 <p align="center">
-  <i>Built with ❤️ using React, Tailwind CSS & Vite.</i>
+  <i>Built with ❤️ </i>
 </p>
